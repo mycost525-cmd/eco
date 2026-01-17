@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head><!-- SEO -->
+  <meta name="description" content="متجر إلكتروني داخل ليبيا يوفر منتجات مختارة بعناية، توصيل سريع، والدفع عند الاستلام. تسوق الآن بكل ثقة.">
+  <meta name="keywords" content="متجر إلكتروني ليبيا, تسوق ليبيا, شراء أونلاين ليبيا, الدفع عند الاستلام">
+  <meta name="author" content="MyStore">
+  
+  <!-- Open Graph (Facebook / WhatsApp) -->
+  <meta property="og:title" content="MyStore | متجر إلكتروني داخل ليبيا">
+  <meta property="og:description" content="تجربة تسوق موثوقة داخل ليبيا مع توصيل سريع ودفع عند الاستلام.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.png">
+  <meta property="og:locale" content="ar_LY">  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-left">
+    <button class="icon-btn" id="cartBtn">
+      🛒 <span id="cart-count">0</span>
+    </button>
+  </div>
+
+  <div class="logo">MyStore</div>
+
+  <div class="header-right">
+    <nav class="desktop-menu">
+      <a href="#" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="icon-btn menu-btn" id="menuBtn">☰</button>
+  </div>
+</header>
+
+<!-- CART (سلة وحدة فقط) -->
+<div class="side-panel" id="cartPanel">
+  <div class="panel-header">
+    <h3>سلة المشتريات</h3>
+    <button class="close-btn" data-close="cartPanel">✕</button>
+  </div>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-footer">
+
+    <div class="cart-total-line">
+      المجموع: <span id="cart-total">0</span> دينار
+    </div>
+  
+    <a href="checkout.html" class="checkout-btn">
+      اشتري الآن
+    </a>
+  
+  </div>
+  
+  
+</div>
+
+<!-- MENU -->
+<div class="side-panel" id="menuPanel">
+  <nav class="mobile-menu">
+    <a href="#" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#">Contact</a>
+  </nav>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-text">
+      <h1>تجربة تسوق موثوقة<br>داخل ليبيا بكل سهولة</h1>
+      <p>
+        نحن متجر إلكتروني نخدم داخل ليبيا، نوفر منتجات مختارة بعناية،
+        توصيل سريع، وخدمة زبناء قريبة منك.
+      </p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn primary">تسوق الآن</a>
+        <a href="#about" class="btn outline">من نحن</a>
+        <a href="#faq" class="btn outline">الأسئلة الشائعة</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/hero.png" alt="صورة المتجر">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>من نحن</h2>
+      <p>
+        نحن متجر إلكتروني متخصص في توفير منتجات مختارة بعناية لتلبية احتياجات الزبائن داخل ليبيا.
+        انطلقت فكرتنا من رغبتنا في تسهيل عملية التسوق عبر الإنترنت، مع التركيز على الجودة، الوضوح، والراحة.
+        
+        نؤمن أن التسوق الإلكتروني يجب أن يكون بسيطًا وآمنًا، لذلك نحرص على:
+        
+        عرض منتجات حقيقية وبمعلومات واضحة
+        
+        أسعار شفافة بدون مفاجآت
+        
+        تواصل مباشر وسريع مع الزبناء
+        
+        خدمة قبل وبعد البيع
+      </p>
+      <p>
+        نعمل يوميًا على تحسين تجربتك معنا، سواء من حيث سرعة التوصيل أو جودة الخدمة.
+        ثقتك هي رأس مالنا، وهدفنا هو بناء علاقة طويلة المدى مع كل زبون.      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://via.placeholder.com/500x400">
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="faq-container">
+    <h2>الأسئلة الشائعة</h2>
+
+    <div class="faq-item">
+      <h3>هل المتجر يعمل داخل ليبيا؟</h3>
+      <p>نعم، نعمل داخل ليبيا.</p>
+    </div> 
+
+    <div class="faq-item">
+      <h3>كم يستغرق وقت التوصيل </h3>
+      <p>عادةً من 1 إلى 3 أيام عمل حسب المدينة ومكان التوصيل.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>هل المنتجات مضمونة؟</h3>
+      <p>نعم، نحرص على جودة المنتجات، وفي حال وجود أي مشكل نساعدك على حله.</p>
+    </div>
+
+
+    <div class="faq-item">
+      <h3>هل الدفع عند الاستلام متوفر؟</h3>
+      <p>نعم، الدفع عند الاستلام.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <h2 class="section-title">المنتجات</h2>
+
+  <div class="products-grid">
+
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://via.placeholder.com/400x300">
+      </div>
+      <div class="product-info">
+        <h3 class="product-title">سماعات بلوتوث</h3>
+        <p class="product-desc">سماعات لاسلكية بجودة صوت عالية، تصميم مريح، وبطارية تدوم طويلاً. مناسبة للمكالمات، الموسيقى، والاستخدام اليومي.</p>
+        <span class="product-price">150</span>
+        <button class="add-to-cart-btn">أضف إلى السلة</button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://via.placeholder.com/400x300">
+      </div>
+      <div class="product-info">
+        <h3 class="product-title">ساعة ذكية</h3>
+        <p class="product-desc">ساعة ذكية بتصميم عصري، تساعدك على متابعة نشاطك اليومي، معدل ضربات القلب، والتنبيهات بكل سهولة.</p>
+        <span class="product-price">230</span>
+        <button class="add-to-cart-btn">أضف إلى السلة</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+
+    <h2>تواصل معنا</h2>
+    <p>
+      عندك سؤال؟ باغي تستفسر على منتج؟  
+      عَمّر الفورم وغادي توصّل مباشرة معنا عبر واتساب.
+    </p>
+
+    <form id="contact-form">
+      <input type="text" id="c-name" placeholder="الاسم" required>
+      <input type="tel" id="c-phone" placeholder="رقم الهاتف" required>
+      <textarea id="c-message" placeholder="اكتب رسالتك..." required></textarea>
+
+      <button type="submit">إرسال عبر واتساب</button>
+    </form>
+    <div class="social-links">
+      <a href="https://www.facebook.com/yourpage" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/yourpage" target="_blank">Instagram</a>
+    </div>
+    
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h3>MyStore</h3>
+      <p>
+        متجر إلكتروني يعمل داخل ليبيا،  
+        نوفر منتجات مختارة بعناية مع توصيل سريع  
+        وخيار الدفع عند الاستلام.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h4>روابط</h4>
+      <a href="#">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>تابعنا</h4>
+      <a href="https://www.facebook.com/yourpage" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/yourpage" target="_blank">Instagram</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 MyStore — جميع الحقوق محفوظة
+  </div>
+</footer>
+
+
+<!-- JS -->
+<script>
+const cartBtn = document.getElementById("cartBtn");
+const menuBtn = document.getElementById("menuBtn");
+
+const cartPanel = document.getElementById("cartPanel");
+const menuPanel = document.getElementById("menuPanel");
+
+// فتح وإغلاق Panels
+function openPanel(panel){
+  [cartPanel, menuPanel].forEach(p => p.classList.remove("active"));
+  panel.classList.add("active");
+}
+
+cartBtn.onclick = () => openPanel(cartPanel);
+menuBtn.onclick = () => openPanel(menuPanel);
+
+document.querySelectorAll(".close-btn").forEach(btn=>{
+  btn.onclick = ()=>{
+    document.getElementById(btn.dataset.close).classList.remove("active");
+  };
+});
+
+// ================= CART =================
+const cart = [];
+const cartItems = document.getElementById("cart-items");
+const cartTotal = document.getElementById("cart-total");
+const cartCount = document.getElementById("cart-count");
+
+// Add to cart
+document.querySelectorAll(".add-to-cart-btn").forEach(btn=>{
+  btn.onclick = ()=>{
+    const card = btn.closest(".product-card");
+    const title = card.querySelector(".product-title").textContent;
+    const price = parseInt(card.querySelector(".product-price").textContent);
+
+    cart.push({title, price});
+    updateCart();
+
+    btn.textContent = "تمت الإضافة ✓";
+    setTimeout(()=>{
+      btn.textContent = "أضف إلى السلة";
+    },1200);
+  };
+});
+
+function updateCart(){
+  cartItems.innerHTML = "";
+  let total = 0;
+
+  cart.forEach((item,i)=>{
+    total += item.price;
+    cartItems.innerHTML += `
+      <div class="cart-item">
+        ${item.title} - ${item.price} دينار
+        <button onclick="removeItem(${i})">✕</button>
+      </div>
+    `;
+  });
+
+  cartTotal.textContent = total;
+  cartCount.textContent = cart.length;
+}
+
+function removeItem(i){
+  cart.splice(i,1);
+  updateCart();
+}
+
+</script>
+
+<script>
+  document.getElementById("contact-form").addEventListener("submit", function(e){
+    e.preventDefault();
+  
+    const name = document.getElementById("c-name").value;
+    const phone = document.getElementById("c-phone").value;
+    const msg = document.getElementById("c-message").value;
+  
+    const text = `📩 رسالة جديدة%0A%0A👤 الاسم: ${name}%0A📞 الهاتف: ${phone}%0A💬 الرسالة: ${msg}`;
+  
+    const whatsappNumber = "2189XXXXXXX"; // رقمك
+    window.open(`https://wa.me/${whatsappNumber}?text=${text}`, "_blank");
+  });
+  </script>
+  
+
+</body>
+</html>

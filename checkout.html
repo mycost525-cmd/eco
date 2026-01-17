@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إتمام الطلب</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+<div class="checkout-container">
+
+  <h1>إتمام الطلب</h1>
+  <p class="subtitle">
+    يرجى ملء المعلومات التالية لإتمام الطلب  
+    (الدفع عند الاستلام داخل ليبيا)
+  </p>
+
+  <form id="checkout-form">
+
+    <div class="form-group">
+      <label>الاسم الكامل</label>
+      <input type="text" id="name" placeholder="اكتب اسمك" required>
+    </div>
+
+    <div class="form-group">
+      <label>رقم الهاتف</label>
+      <input type="tel" id="phone" placeholder="09xxxxxxxx" required>
+    </div>
+
+    <div class="form-group">
+      <label>المدينة</label>
+      <input type="text" id="city" placeholder="طرابلس / بنغازي..." required>
+    </div>
+
+    <div class="form-group">
+      <label>العنوان الكامل</label>
+      <textarea id="address" placeholder="المنطقة – الشارع – أي ملاحظة"></textarea>
+    </div>
+
+    <button type="submit" class="confirm-btn">
+      تأكيد الطلب عبر واتساب
+    </button>
+
+  </form>
+
+  <a href="index.html" class="back-link">
+    ← الرجوع إلى المتجر
+  </a>
+
+</div>
+
+<script>
+document.getElementById("checkout-form").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const city = document.getElementById("city").value;
+  const address = document.getElementById("address").value;
+
+  let message = `طلب جديد 🛒%0A%0A`;
+  message += `👤 الاسم: ${name}%0A`;
+  message += `📞 الهاتف: ${phone}%0A`;
+  message += `🏙️ المدينة: ${city}%0A`;
+  message += `📍 العنوان: ${address}%0A%0A`;
+  message += `🚚 الدفع عند الاستلام داخل ليبيا`;
+
+  const whatsappNumber = "+212779999521"; // ❗ بدّل رقمك هنا
+  const url = `https://wa.me/${whatsappNumber}?text=${message}`;
+
+  window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
